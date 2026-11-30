@@ -1,0 +1,15 @@
+// KUTUB config constants
+window.KUTUB = window.KUTUB || {};
+var K = window.KUTUB;
+K.W = 48; K.H = 40; K.D = 48;
+K.BLOCK = { AIR:0, STONE:1, NORTH:2, SOUTH:3, KEYSTONE:4, SOCKET:5, SOCKET_LOCKED:6 };
+K.PIT = { x0:16, x1:32, z0:16, z1:32 };
+K.STORM_TIME = 180;
+K.HEARTS_MAX = 3;
+K.MINE_RANGE = 6;
+K.PLACE_RANGE = 6;
+K.PLAYER_SPEED = 4.5;
+K.JUMP_VEL = 6.5;
+K.GRAVITY = 16;
+K.PLAYER_W = 0.5;
+K.PLAYER_H = 1.7;
